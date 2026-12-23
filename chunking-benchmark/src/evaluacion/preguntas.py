@@ -1,0 +1,123 @@
+# "respuesta" no la usa el programa: sirve para revisar a mano lo que contesta el modelo.
+PREGUNTAS = [
+    {
+        "pregunta": "Según el apartado 9, ¿cuánto tiempo mantienen su validez los certificados cuando se ha retirado una designación, salvo en los casos excluidos?",
+        "documento": "OJ_L_202401689_ES_TXT.pdf",
+        "paginas": [75],
+        "respuesta": "Nueve meses.",
+    },
+    {
+        "pregunta": "Si un sistema de IA de alto riesgo causa la muerte de una persona, ¿cuántos días como máximo hay para comunicarlo a las autoridades?",
+        "documento": "OJ_L_202401689_ES_TXT.pdf",
+        "paginas": [102],
+        "respuesta": "Diez días desde que se tiene conocimiento del incidente.",
+    },
+    {
+        "pregunta": "What values of warmup steps and label smoothing were used to train the Transformer?",
+        "documento": "1706.03762v7.pdf",
+        "paginas": [7, 8],
+        "respuesta": "4000 warmup steps y label smoothing de 0.1.",
+    },
+    {
+        "pregunta": "¿Cuántas horas puede retener la policía a una persona antes de soltarla o llevarla ante un juez?",
+        "documento": "BOE-A-1978-31229-consolidado.pdf",
+        "paginas": [6],
+        "respuesta": "72 horas como máximo.",
+    },
+    {
+        "pregunta": "¿Cuántas firmas de ciudadanos hacen falta para presentar una proposición de ley?",
+        "documento": "BOE-A-1978-31229-consolidado.pdf",
+        "paginas": [19],
+        "respuesta": "Al menos 500.000 firmas acreditadas.",
+    },
+    {
+        "pregunta": "¿Qué porcentaje de cumplimiento de los módulos de rendimiento alcanzó la magistrada sancionada en 2021?",
+        "documento": "BOE-A-2026-17882.pdf",
+        "paginas": [4],
+        "respuesta": "El 112,6 por 100.",
+    },
+    {
+        "pregunta": "En el recurso de Extremadura contra la Ley de amnistía, ¿cuántos días más le dieron al abogado del Estado para presentar alegaciones?",
+        "documento": "BOE-A-2026-17883.pdf",
+        "paginas": [9],
+        "respuesta": "Ocho días más.",
+    },
+    {
+        "pregunta": "How many people did Berkshire's insurance businesses and BNSF Railway each employ at the end of 2023?",
+        "documento": "d445846dars.pdf",
+        "paginas": [25, 30],
+        "respuesta": "Unas 43.000 personas en seguros y 37.000 en BNSF Railway.",
+    },
+    {
+        "pregunta": "How many people did Berkshire's insurance businesses employ at the end of 2024?",
+        "documento": "d810841dars.pdf",
+        "paginas": [23],
+        "respuesta": "Unas 41.500 personas.",
+    },
+    {
+        "pregunta": "How many people did Berkshire's insurance businesses employ at the end of 2025?",
+        "documento": "d948018dars.pdf",
+        "paginas": [27],
+        "respuesta": "Unas 42.600 personas.",
+    },
+    {
+        "pregunta": "How much money does the World Bank project to improve health in the Pacific islands involve?",
+        "documento": "IDU-8be4c6e8-00d6-4f4c-a53e-2414064131ff.pdf",
+        "paginas": [12],
+        "respuesta": "239,5 millones de dólares.",
+    },
+    {
+        "pregunta": "What are the per capita greenhouse gas emissions of the Least Developed Countries?",
+        "documento": "IPCC 2023.pdf",
+        "paginas": [11],
+        "respuesta": "1,7 toneladas de CO2 equivalente por persona.",
+    },
+    {
+        "pregunta": "¿Cuánto sube el dividendo que propone Aena con cargo a 2025 respecto al del año anterior?",
+        "documento": "aena-resultados-2025.pdf",
+        "paginas": [2],
+        "respuesta": "Un 11,7%.",
+    },
+    {
+        "pregunta": "¿Por cuánto dinero vendió Redeia su participación en Hispasat?",
+        "documento": "redeia-resultados-2025.pdf",
+        "paginas": [1],
+        "respuesta": "Por 725 millones de euros.",
+    },
+    {
+        "pregunta": "¿Qué EBITDA obtuvo Redeia en el primer trimestre de 2026?",
+        "documento": "redeia-resultados-1T-2026.pdf",
+        "paginas": [2],
+        "respuesta": "338,8 millones de euros.",
+    },
+    {
+        "pregunta": "¿Cuál fue el ROACE de Repsol en 2025 según las NIIF-UE?",
+        "documento": "repsol-medidas-alternativas-2025.pdf",
+        "paginas": [5],
+        "respuesta": "Un 6,2% (8,2% a CCS).",
+    },
+    {
+        "pregunta": "¿Cuál fue el resultado neto ajustado del negocio Industrial de Repsol en el segundo trimestre de 2026?",
+        "documento": "repsol-medidas-alternativas-1S-2026.pdf",
+        "paginas": [3],
+        "respuesta": "1.243 millones de euros.",
+    },
+    {
+        "pregunta": "¿Cuántos colegios participaron en el concurso de educación financiera del Banco de España?",
+        "documento": "bde-institucional-2024-en-breve.pdf",
+        "paginas": [14],
+        "respuesta": "138 centros educativos en el curso 2023-2024.",
+    },
+    {
+        "pregunta": "¿Qué parte del balance del Banco de España llegaron a suponer los préstamos TLTRO-III a finales de 2021?",
+        "documento": "bde-institucional-2024-capitulo5.pdf",
+        "paginas": [8],
+        "respuesta": "El 25% del balance, cerca de 290.000 millones.",
+    },
+    {
+        "pregunta": "¿Cuántas acciones propias canceló Iberdrola en 2025?",
+        "documento": "bme-autocartera-2026.pdf",
+        "paginas": [8],
+        "respuesta": "200,6 millones de acciones.",
+    },
+]

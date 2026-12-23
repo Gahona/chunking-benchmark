@@ -1,0 +1,1361 @@
+{
+  "fixed_size": [
+    {
+      "pregunta": "Según el apartado 9, ¿cuánto tiempo mantienen su validez los certificados cuando se ha retirado una designación, salvo en los casos excluidos?",
+      "respuesta_correcta": "Nueve meses.",
+      "respuesta_modelo": "Según el apartado 9 del documento, los certificados mantendrán su validez durante nueve meses en las circunstancias siguientes:\n\n* La autoridad nacional competente del Estado miembro en el que tiene su domicilio social el proveedor del sistema de IA de alto riesgo cubierto por el certificado ha confirmado que no existe ningún riesgo para la salud, la seguridad o los derechos fundamentales asociado al sistema de IA de alto riesgo de que se trate.\n* Otro organismo notificado ha confirmado por escrito que asumirá la responsabilidad inmediata de dichos sistemas de IA y completa su evaluación en el plazo de doce meses a partir de la retirada de la designación.\n\nEn ambos casos, los certificados mantendrán su validez durante nueve meses.",
+      "paginas_correctas": [
+        75
+      ],
+      "recuperados": [
+        "OJ_L_202401689_ES_TXT.pdf p.75",
+        "OJ_L_202401689_ES_TXT.pdf p.74",
+        "OJ_L_202401689_ES_TXT.pdf p.74",
+        "OJ_L_202401689_ES_TXT.pdf p.79",
+        "OJ_L_202401689_ES_TXT.pdf p.79"
+      ],
+      "faithfulness": 1.0,
+      "juez": [
+        {
+          "frase": "Según el apartado 9 del documento, los certificados mantendrán su validez durante nueve meses en las circunstancias siguientes:",
+          "respaldada": true
+        },
+        {
+          "frase": "* La autoridad nacional competente del Estado miembro en el que tiene su domicilio social el proveedor del sistema de IA de alto riesgo cubierto por el certificado ha confirmado que no existe ningún riesgo para la salud, la seguridad o los derechos fundamentales asociado al sistema de IA de alto riesgo de que se trate.",
+          "respaldada": true
+        },
+        {
+          "frase": "* Otro organismo notificado ha confirmado por escrito que asumirá la responsabilidad inmediata de dichos sistemas de IA y completa su evaluación en el plazo de doce meses a partir de la retirada de la designación.",
+          "respaldada": true
+        },
+        {
+          "frase": "En ambos casos, los certificados mantendrán su validez durante nueve meses.",
+          "respaldada": true
+        }
+      ]
+    },
+    {
+      "pregunta": "Si un sistema de IA de alto riesgo causa la muerte de una persona, ¿cuántos días como máximo hay para comunicarlo a las autoridades?",
+      "respuesta_correcta": "Diez días desde que se tiene conocimiento del incidente.",
+      "respuesta_modelo": "Según el apartado 4 del documento, si un sistema de IA de alto riesgo causa la muerte de una persona, la notificación se efectuará de manera inmediata después de que el proveedor o el responsable del despliegue haya establecido una relación causal entre el sistema de IA y el incidente grave, en un plazo no superior a diez días a contar de la fecha en la que el proveedor o, en su caso, el responsable del despliegue tenga conocimiento del incidente grave.\n\nEn este caso, el plazo máximo para comunicar la notificación a las autoridades es de 10 días.",
+      "paginas_correctas": [
+        102
+      ],
+      "recuperados": [
+        "OJ_L_202401689_ES_TXT.pdf p.102",
+        "OJ_L_202401689_ES_TXT.pdf p.66",
+        "OJ_L_202401689_ES_TXT.pdf p.102",
+        "OJ_L_202401689_ES_TXT.pdf p.64",
+        "OJ_L_202401689_ES_TXT.pdf p.68"
+      ],
+      "faithfulness": 0.5,
+      "juez": [
+        {
+          "frase": "Según el apartado 4 del documento, si un sistema de IA de alto riesgo causa la muerte de una persona, la notificación se efectuará de manera inmediata después de que el proveedor o el responsable del despliegue haya establecido una relación causal entre el sistema de IA y el incidente grave, en un plazo no superior a diez días a contar de la fecha en la que el proveedor o, en su caso, el responsable del despliegue tenga conocimiento del incidente grave.",
+          "respaldada": true
+        },
+        {
+          "frase": "En este caso, el plazo máximo para comunicar la notificación a las autoridades es de 10 días.",
+          "respaldada": false
+        }
+      ]
+    },
+    {
+      "pregunta": "What values of warmup steps and label smoothing were used to train the Transformer?",
+      "respuesta_correcta": "4000 warmup steps y label smoothing de 0.1.",
+      "respuesta_modelo": "Según el documento, los valores de warmup_steps y label smoothing que se utilizaron para entrenar el Transformer son:\n\n* warmup_steps = 4000\n* ϵls = 0.1 (label smoothing)\n\nEstos valores se mencionan en la sección 5.3 Optimizer del documento.",
+      "paginas_correctas": [
+        7,
+        8
+      ],
+      "recuperados": [
+        "1706.03762v7.pdf p.7",
+        "1706.03762v7.pdf p.8",
+        "1706.03762v7.pdf p.9",
+        "1706.03762v7.pdf p.8",
+        "1706.03762v7.pdf p.10"
+      ],
+      "faithfulness": 1.0,
+      "juez": [
+        {
+          "frase": "Según el documento, los valores de warmup_steps y label smoothing que se utilizaron para entrenar el Transformer son:",
+          "respaldada": true
+        },
+        {
+          "frase": "* warmup_steps = 4000",
+          "respaldada": true
+        },
+        {
+          "frase": "* ϵls = 0.1 (label smoothing)",
+          "respaldada": true
+        },
+        {
+          "frase": "Estos valores se mencionan en la sección 5.3 Optimizer del documento.",
+          "respaldada": true
+        }
+      ]
+    },
+    {
+      "pregunta": "¿Cuántas horas puede retener la policía a una persona antes de soltarla o llevarla ante un juez?",
+      "respuesta_correcta": "72 horas como máximo.",
+      "respuesta_modelo": "Según el artículo 2 del BOE-A-1978-31229-consolidado.pdf, la detención preventiva no podrá durar más del tiempo estrictamente necesario para la realización de las averiguaciones tendentes al esclarecimiento de los hechos, y en todo caso, en el plazo máximo de setenta y dos horas, el detenido deberá ser puesto en libertad o a disposición de la autoridad judicial.",
+      "paginas_correctas": [
+        6
+      ],
+      "recuperados": [
+        "BOE-A-1978-31229-consolidado.pdf p.6",
+        "OJ_L_202401689_ES_TXT.pdf p.10",
+        "BOE-A-2026-17882.pdf p.4",
+        "BOE-A-2026-17882.pdf p.2",
+        "BOE-A-2026-17882.pdf p.24"
+      ],
+      "faithfulness": 1.0,
+      "juez": [
+        {
+          "frase": "Según el artículo 2 del BOE-A-1978-31229-consolidado.pdf, la detención preventiva no podrá durar más del tiempo estrictamente necesario para la realización de las averiguaciones tendentes al esclarecimiento de los hechos, y en todo caso, en el plazo máximo de setenta y dos horas, el detenido deberá ser puesto en libertad o a disposición de la autoridad judicial.",
+          "respaldada": true
+        }
+      ]
+    },
+    {
+      "pregunta": "¿Cuántas firmas de ciudadanos hacen falta para presentar una proposición de ley?",
+      "respuesta_correcta": "Al menos 500.000 firmas acreditadas.",
+      "respuesta_modelo": "Según el artículo 3 del documento BOE-A-1978-31229-consolidado.pdf, se requieren no menos de 500.000 firmas acreditadas para presentar una proposición de ley.",
+      "paginas_correctas": [
+        19
+      ],
+      "recuperados": [
+        "BOE-A-1978-31229-consolidado.pdf p.19",
+        "BOE-A-1978-31229-consolidado.pdf p.17",
+        "BOE-A-1978-31229-consolidado.pdf p.18",
+        "BOE-A-1978-31229-consolidado.pdf p.15",
+        "BOE-A-1978-31229-consolidado.pdf p.17"
+      ],
+      "faithfulness": 1.0,
+      "juez": [
+        {
+          "frase": "Según el artículo 3 del documento BOE-A-1978-31229-consolidado.pdf, se requieren no menos de 500.000 firmas acreditadas para presentar una proposición de ley.",
+          "respaldada": true
+        }
+      ]
+    },
+    {
+      "pregunta": "¿Qué porcentaje de cumplimiento de los módulos de rendimiento alcanzó la magistrada sancionada en 2021?",
+      "respuesta_correcta": "El 112,6 por 100.",
+      "respuesta_modelo": "Según la sentencia, la magistrada sancionada alcanzó un índice de cumplimiento de los módulos de rendimiento del 112,6 por 100 en el año 2021.",
+      "paginas_correctas": [
+        4
+      ],
+      "recuperados": [
+        "BOE-A-2026-17882.pdf p.2",
+        "BOE-A-2026-17882.pdf p.4",
+        "BOE-A-2026-17882.pdf p.2",
+        "BOE-A-2026-17882.pdf p.25",
+        "BOE-A-2026-17882.pdf p.9"
+      ],
+      "faithfulness": 1.0,
+      "juez": [
+        {
+          "frase": "Según la sentencia, la magistrada sancionada alcanzó un índice de cumplimiento de los módulos de rendimiento del 112,6 por 100 en el año 2021.",
+          "respaldada": true
+        }
+      ]
+    },
+    {
+      "pregunta": "En el recurso de Extremadura contra la Ley de amnistía, ¿cuántos días más le dieron al abogado del Estado para presentar alegaciones?",
+      "respuesta_correcta": "Ocho días más.",
+      "respuesta_modelo": "Según el documento BOE-A-2026-17883.pdf, el abogado del Estado recibió una prórroga de ocho días más para presentar alegaciones.",
+      "paginas_correctas": [
+        9
+      ],
+      "recuperados": [
+        "BOE-A-2026-17883.pdf p.9",
+        "BOE-A-2026-17883.pdf p.12",
+        "BOE-A-2026-17883.pdf p.13",
+        "BOE-A-2026-17883.pdf p.1",
+        "BOE-A-2026-17883.pdf p.12"
+      ],
+      "faithfulness": 1.0,
+      "juez": [
+        {
+          "frase": "Según el documento BOE-A-2026-17883.pdf, el abogado del Estado recibió una prórroga de ocho días más para presentar alegaciones.",
+          "respaldada": true
+        }
+      ]
+    },
+    {
+      "pregunta": "How many people did Berkshire's insurance businesses and BNSF Railway each employ at the end of 2023?",
+      "respuesta_correcta": "Unas 43.000 personas en seguros y 37.000 en BNSF Railway.",
+      "respuesta_modelo": "No hay información suficiente para responder a la pregunta. El contexto proporcionado solo menciona el número de empleados de Berkshire's insurance businesses, que era de aproximadamente 43,000 personas, pero no menciona el número de empleados de BNSF Railway.",
+      "paginas_correctas": [
+        25,
+        30
+      ],
+      "recuperados": [
+        "d445846dars.pdf p.25",
+        "d810841dars.pdf p.23",
+        "d948018dars.pdf p.27",
+        "d445846dars.pdf p.53",
+        "d948018dars.pdf p.151"
+      ],
+      "faithfulness": null,
+      "juez": []
+    },
+    {
+      "pregunta": "How many people did Berkshire's insurance businesses employ at the end of 2024?",
+      "respuesta_correcta": "Unas 41.500 personas.",
+      "respuesta_modelo": "Según el documento, Berkshire's insurance businesses emplearon aproximadamente 41,500 personas a finales de 2024.",
+      "paginas_correctas": [
+        23
+      ],
+      "recuperados": [
+        "d445846dars.pdf p.25",
+        "d810841dars.pdf p.23",
+        "d948018dars.pdf p.27",
+        "d948018dars.pdf p.151",
+        "d810841dars.pdf p.146"
+      ],
+      "faithfulness": 1.0,
+      "juez": [
+        {
+          "frase": "Según el documento, Berkshire's insurance businesses emplearon aproximadamente 41,500 personas a finales de 2024.",
+          "respaldada": true
+        }
+      ]
+    },
+    {
+      "pregunta": "How many people did Berkshire's insurance businesses employ at the end of 2025?",
+      "respuesta_correcta": "Unas 42.600 personas.",
+      "respuesta_modelo": "Según el documento d948018dars.pdf, página 27, Berkshire's insurance businesses emplearon aproximadamente 42,600 personas a finales de 2025.",
+      "paginas_correctas": [
+        27
+      ],
+      "recuperados": [
+        "d948018dars.pdf p.27",
+        "d445846dars.pdf p.25",
+        "d810841dars.pdf p.23",
+        "d948018dars.pdf p.13",
+        "d810841dars.pdf p.54"
+      ],
+      "faithfulness": 1.0,
+      "juez": [
+        {
+          "frase": "Según el documento d948018dars.pdf, página 27, Berkshire's insurance businesses emplearon aproximadamente 42,600 personas a finales de 2025.",
+          "respaldada": true
+        }
+      ]
+    },
+    {
+      "pregunta": "How much money does the World Bank project to improve health in the Pacific islands involve?",
+      "respuesta_correcta": "239,5 millones de dólares.",
+      "respuesta_modelo": "Según el documento, el proyecto Pacific Healthy Islands Transformation (PHIT) del World Bank involucra un presupuesto de $239.5 millones.",
+      "paginas_correctas": [
+        12
+      ],
+      "recuperados": [
+        "IDU-8be4c6e8-00d6-4f4c-a53e-2414064131ff.pdf p.12",
+        "IDU-8be4c6e8-00d6-4f4c-a53e-2414064131ff.pdf p.12",
+        "IDU-8be4c6e8-00d6-4f4c-a53e-2414064131ff.pdf p.17",
+        "IDU-8be4c6e8-00d6-4f4c-a53e-2414064131ff.pdf p.21",
+        "IDU-8be4c6e8-00d6-4f4c-a53e-2414064131ff.pdf p.31"
+      ],
+      "faithfulness": 1.0,
+      "juez": [
+        {
+          "frase": "Según el documento, el proyecto Pacific Healthy Islands Transformation (PHIT) del World Bank involucra un presupuesto de $239.5 millones.",
+          "respaldada": true
+        }
+      ]
+    },
+    {
+      "pregunta": "What are the per capita greenhouse gas emissions of the Least Developed Countries?",
+      "respuesta_correcta": "1,7 toneladas de CO2 equivalente por persona.",
+      "respuesta_modelo": "Según el documento IPCC 2023.pdf, en la página 11, se menciona que los países menos desarrollados (LDCs) tienen per capita emissions de CO2 de 1.7 tCO2-eq.",
+      "paginas_correctas": [
+        11
+      ],
+      "recuperados": [
+        "IPCC 2023.pdf p.11",
+        "IPCC 2023.pdf p.10",
+        "IPCC 2023.pdf p.10",
+        "IDU-8be4c6e8-00d6-4f4c-a53e-2414064131ff.pdf p.37",
+        "IPCC 2023.pdf p.10"
+      ],
+      "faithfulness": 1.0,
+      "juez": [
+        {
+          "frase": "Según el documento IPCC 2023.pdf, en la página 11, se menciona que los países menos desarrollados (LDCs) tienen per capita emissions de CO2 de 1.7 tCO2-eq.",
+          "respaldada": true
+        }
+      ]
+    },
+    {
+      "pregunta": "¿Cuánto sube el dividendo que propone Aena con cargo a 2025 respecto al del año anterior?",
+      "respuesta_correcta": "Un 11,7%.",
+      "respuesta_modelo": "Según el documento, el dividendo propuesto por Aena para 2025 es de 1,09 euros brutos por acción, lo que supone un incremento del 11,7% respecto al dividendo de 2024, que no se menciona explícitamente en el documento. Sin embargo, se menciona que el dividendo de 2024 fue de 0,99 euros brutos por acción, ya que la política del 80% de pay-out se aplica. Por lo tanto, el dividendo de 2025 es del 11,7% mayor que el dividendo de 2024.",
+      "paginas_correctas": [
+        2
+      ],
+      "recuperados": [
+        "aena-resultados-2025.pdf p.1",
+        "aena-resultados-2025.pdf p.2",
+        "aena-resultados-2025.pdf p.3",
+        "repsol-medidas-alternativas-2025.pdf p.5",
+        "redeia-resultados-2025.pdf p.1"
+      ],
+      "faithfulness": 1.0,
+      "juez": [
+        {
+          "frase": "Según el documento, el dividendo propuesto por Aena para 2025 es de 1,09 euros brutos por acción, lo que supone un incremento del 11,7% respecto al dividendo de 2024, que no se menciona explícitamente en el documento.",
+          "respaldada": true
+        },
+        {
+          "frase": "Sin embargo, se menciona que el dividendo de 2024 fue de 0,99 euros brutos por acción, ya que la política del 80% de pay-out se aplica.",
+          "respaldada": true
+        },
+        {
+          "frase": "Por lo tanto, el dividendo de 2025 es del 11,7% mayor que el dividendo de 2024.",
+          "respaldada": true
+        }
+      ]
+    },
+    {
+      "pregunta": "¿Por cuánto dinero vendió Redeia su participación en Hispasat?",
+      "respuesta_correcta": "Por 725 millones de euros.",
+      "respuesta_modelo": "Según el documento \"redeia-resultados-2025.pdf\" | Página: 3, Redeia vendió su participación en Hispasat por un importe de 725 millones de euros.",
+      "paginas_correctas": [
+        1
+      ],
+      "recuperados": [
+        "redeia-resultados-2025.pdf p.1",
+        "redeia-resultados-2025.pdf p.3",
+        "redeia-resultados-1T-2026.pdf p.3",
+        "redeia-resultados-1T-2026.pdf p.1",
+        "redeia-resultados-2025.pdf p.3"
+      ],
+      "faithfulness": 0.0,
+      "juez": [
+        {
+          "frase": "Según el documento \"redeia-resultados-2025.pdf\" | Página: 3, Redeia vendió su participación en Hispasat por un importe de 725 millones de euros.",
+          "respaldada": false
+        }
+      ]
+    },
+    {
+      "pregunta": "¿Qué EBITDA obtuvo Redeia en el primer trimestre de 2026?",
+      "respuesta_correcta": "338,8 millones de euros.",
+      "respuesta_modelo": "No hay información suficiente en el contexto proporcionado para determinar el EBITDA de Redeia en el primer trimestre de 2026.",
+      "paginas_correctas": [
+        2
+      ],
+      "recuperados": [
+        "redeia-resultados-1T-2026.pdf p.1",
+        "redeia-resultados-2025.pdf p.3",
+        "redeia-resultados-2025.pdf p.1",
+        "redeia-resultados-1T-2026.pdf p.3",
+        "redeia-resultados-1T-2026.pdf p.2"
+      ],
+      "faithfulness": null,
+      "juez": []
+    },
+    {
+      "pregunta": "¿Cuál fue el ROACE de Repsol en 2025 según las NIIF-UE?",
+      "respuesta_correcta": "Un 6,2% (8,2% a CCS).",
+      "respuesta_modelo": "Según el documento \"repsol-medidas-alternativas-2025.pdf\" | Página: 5, el ROACE de Repsol en 2025 según las NIIF-UE fue del 6,2%.",
+      "paginas_correctas": [
+        5
+      ],
+      "recuperados": [
+        "repsol-medidas-alternativas-2025.pdf p.5",
+        "repsol-medidas-alternativas-1S-2026.pdf p.5",
+        "bme-autocartera-2026.pdf p.8",
+        "repsol-medidas-alternativas-2025.pdf p.4",
+        "repsol-medidas-alternativas-1S-2026.pdf p.2"
+      ],
+      "faithfulness": 1.0,
+      "juez": [
+        {
+          "frase": "Según el documento \"repsol-medidas-alternativas-2025.pdf\" | Página: 5, el ROACE de Repsol en 2025 según las NIIF-UE fue del 6,2%.",
+          "respaldada": true
+        }
+      ]
+    },
+    {
+      "pregunta": "¿Cuál fue el resultado neto ajustado del negocio Industrial de Repsol en el segundo trimestre de 2026?",
+      "respuesta_correcta": "1.243 millones de euros.",
+      "respuesta_modelo": "Según el documento, el resultado neto ajustado del negocio Industrial de Repsol en el segundo trimestre de 2026 fue de 147 millones de euros.",
+      "paginas_correctas": [
+        3
+      ],
+      "recuperados": [
+        "repsol-medidas-alternativas-1S-2026.pdf p.3",
+        "repsol-medidas-alternativas-1S-2026.pdf p.2",
+        "repsol-medidas-alternativas-1S-2026.pdf p.4",
+        "repsol-medidas-alternativas-2025.pdf p.2",
+        "repsol-medidas-alternativas-2025.pdf p.15"
+      ],
+      "faithfulness": 0.0,
+      "juez": [
+        {
+          "frase": "Según el documento, el resultado neto ajustado del negocio Industrial de Repsol en el segundo trimestre de 2026 fue de 147 millones de euros.",
+          "respaldada": false
+        }
+      ]
+    },
+    {
+      "pregunta": "¿Cuántos colegios participaron en el concurso de educación financiera del Banco de España?",
+      "respuesta_correcta": "138 centros educativos en el curso 2023-2024.",
+      "respuesta_modelo": "Según el documento, más de 1.000 centros educativos inscritos en la 14.ª edición del Programa Escolar de Educación Financiera participaron en el concurso.",
+      "paginas_correctas": [
+        14
+      ],
+      "recuperados": [
+        "bde-institucional-2024-en-breve.pdf p.14",
+        "bde-institucional-2024-en-breve.pdf p.14",
+        "bde-institucional-2024-en-breve.pdf p.10",
+        "bde-institucional-2024-en-breve.pdf p.13",
+        "bde-institucional-2024-en-breve.pdf p.33"
+      ],
+      "faithfulness": 1.0,
+      "juez": [
+        {
+          "frase": "Según el documento, más de 1.000 centros educativos inscritos en la 14.ª edición del Programa Escolar de Educación Financiera participaron en el concurso.",
+          "respaldada": true
+        }
+      ]
+    },
+    {
+      "pregunta": "¿Qué parte del balance del Banco de España llegaron a suponer los préstamos TLTRO-III a finales de 2021?",
+      "respuesta_correcta": "El 25% del balance, cerca de 290.000 millones.",
+      "respuesta_modelo": "Según el documento, a finales de 2021, los préstamos TLTRO-III llegaron a representar el 25% del balance del Banco de España.",
+      "paginas_correctas": [
+        8
+      ],
+      "recuperados": [
+        "bde-institucional-2024-capitulo5.pdf p.8",
+        "bde-institucional-2024-capitulo5.pdf p.6",
+        "bde-institucional-2024-capitulo5.pdf p.7",
+        "bde-institucional-2024-capitulo5.pdf p.8",
+        "bde-institucional-2024-en-breve.pdf p.33"
+      ],
+      "faithfulness": 1.0,
+      "juez": [
+        {
+          "frase": "Según el documento, a finales de 2021, los préstamos TLTRO-III llegaron a representar el 25% del balance del Banco de España.",
+          "respaldada": true
+        }
+      ]
+    },
+    {
+      "pregunta": "¿Cuántas acciones propias canceló Iberdrola en 2025?",
+      "respuesta_correcta": "200,6 millones de acciones.",
+      "respuesta_modelo": "Según el documento, Iberdrola canceló 200,6 millones de acciones en 2025.",
+      "paginas_correctas": [
+        8
+      ],
+      "recuperados": [
+        "bme-autocartera-2026.pdf p.8",
+        "bme-autocartera-2026.pdf p.4",
+        "bme-autocartera-2026.pdf p.5",
+        "bme-autocartera-2026.pdf p.6",
+        "bme-autocartera-2026.pdf p.9"
+      ],
+      "faithfulness": 1.0,
+      "juez": [
+        {
+          "frase": "Según el documento, Iberdrola canceló 200,6 millones de acciones en 2025.",
+          "respaldada": true
+        }
+      ]
+    }
+  ],
+  "recursive": [
+    {
+      "pregunta": "Según el apartado 9, ¿cuánto tiempo mantienen su validez los certificados cuando se ha retirado una designación, salvo en los casos excluidos?",
+      "respuesta_correcta": "Nueve meses.",
+      "respuesta_modelo": "Según el apartado 9 del documento, los certificados mantendrán su validez durante nueve meses en las circunstancias siguientes:\n\n* La autoridad nacional competente del Estado miembro en el que tiene su domicilio social el proveedor del sistema de IA de alto riesgo cubierto por el certificado ha confirmado que no existe ningún riesgo para la salud, la seguridad o los derechos fundamentales asociado al sistema de IA de alto riesgo de que se trate, y\n* Otro organismo notificado ha confirmado por escrito que asumirá la responsabilidad inmediata de dichos sistemas de IA y completa su evaluación en el plazo de doce meses a partir de la retirada de la designación.\n\nEn este caso, los certificados mantendrán su validez durante nueve meses.",
+      "paginas_correctas": [
+        75
+      ],
+      "recuperados": [
+        "OJ_L_202401689_ES_TXT.pdf p.75",
+        "OJ_L_202401689_ES_TXT.pdf p.74",
+        "OJ_L_202401689_ES_TXT.pdf p.74",
+        "OJ_L_202401689_ES_TXT.pdf p.79",
+        "OJ_L_202401689_ES_TXT.pdf p.79"
+      ],
+      "faithfulness": 1.0,
+      "juez": [
+        {
+          "frase": "Según el apartado 9 del documento, los certificados mantendrán su validez durante nueve meses en las circunstancias siguientes:",
+          "respaldada": true
+        },
+        {
+          "frase": "* La autoridad nacional competente del Estado miembro en el que tiene su domicilio social el proveedor del sistema de IA de alto riesgo cubierto por el certificado ha confirmado que no existe ningún riesgo para la salud, la seguridad o los derechos fundamentales asociado al sistema de IA de alto riesgo de que se trate, y",
+          "respaldada": true
+        },
+        {
+          "frase": "* Otro organismo notificado ha confirmado por escrito que asumirá la responsabilidad inmediata de dichos sistemas de IA y completa su evaluación en el plazo de doce meses a partir de la retirada de la designación.",
+          "respaldada": true
+        },
+        {
+          "frase": "En este caso, los certificados mantendrán su validez durante nueve meses.",
+          "respaldada": true
+        }
+      ]
+    },
+    {
+      "pregunta": "Si un sistema de IA de alto riesgo causa la muerte de una persona, ¿cuántos días como máximo hay para comunicarlo a las autoridades?",
+      "respuesta_correcta": "Diez días desde que se tiene conocimiento del incidente.",
+      "respuesta_modelo": "Según el documento OJ_L_202401689_ES_TXT.pdf | Página: 104, en caso de fallecimiento de una persona, la notificación se efectuará de manera inmediata después de que el proveedor o el responsable del despliegue haya establecido —o tan pronto como sospeche— una relación causal entre el sistema de IA de alto riesgo y el incidente grave, en un plazo no superior a diez días a contar de la fecha en la que el proveedor o, en su caso, el responsable del despliegue tenga conocimiento del incidente grave.\n\nPor lo tanto, en este caso, el plazo máximo para comunicar la notificación a las autoridades es de 10 días.",
+      "paginas_correctas": [
+        102
+      ],
+      "recuperados": [
+        "OJ_L_202401689_ES_TXT.pdf p.102",
+        "OJ_L_202401689_ES_TXT.pdf p.66",
+        "OJ_L_202401689_ES_TXT.pdf p.20",
+        "OJ_L_202401689_ES_TXT.pdf p.64",
+        "OJ_L_202401689_ES_TXT.pdf p.68"
+      ],
+      "faithfulness": 0.5,
+      "juez": [
+        {
+          "frase": "Según el documento OJ_L_202401689_ES_TXT.pdf | Página: 104, en caso de fallecimiento de una persona, la notificación se efectuará de manera inmediata después de que el proveedor o el responsable del despliegue haya establecido —o tan pronto como sospeche— una relación causal entre el sistema de IA de alto riesgo y el incidente grave, en un plazo no superior a diez días a contar de la fecha en la que el proveedor o, en su caso, el responsable del despliegue tenga conocimiento del incidente grave.",
+          "respaldada": true
+        },
+        {
+          "frase": "Por lo tanto, en este caso, el plazo máximo para comunicar la notificación a las autoridades es de 10 días.",
+          "respaldada": false
+        }
+      ]
+    },
+    {
+      "pregunta": "What values of warmup steps and label smoothing were used to train the Transformer?",
+      "respuesta_correcta": "4000 warmup steps y label smoothing de 0.1.",
+      "respuesta_modelo": "Según el documento, se utilizaron los siguientes valores:\n\n* Warmup steps: 4000\n* Label smoothing: ϵls = 0.1",
+      "paginas_correctas": [
+        7,
+        8
+      ],
+      "recuperados": [
+        "1706.03762v7.pdf p.8",
+        "1706.03762v7.pdf p.7",
+        "1706.03762v7.pdf p.8",
+        "1706.03762v7.pdf p.9",
+        "1706.03762v7.pdf p.10"
+      ],
+      "faithfulness": 1.0,
+      "juez": [
+        {
+          "frase": "Según el documento, se utilizaron los siguientes valores:",
+          "respaldada": true
+        },
+        {
+          "frase": "* Warmup steps: 4000",
+          "respaldada": true
+        },
+        {
+          "frase": "* Label smoothing: ϵls = 0.1",
+          "respaldada": true
+        }
+      ]
+    },
+    {
+      "pregunta": "¿Cuántas horas puede retener la policía a una persona antes de soltarla o llevarla ante un juez?",
+      "respuesta_correcta": "72 horas como máximo.",
+      "respuesta_modelo": "Según el artículo 2 del BOE-A-1978-31229-consolidado.pdf, la detención preventiva no podrá durar más del tiempo estrictamente necesario para la realización de las averiguaciones tendentes al esclarecimiento de los hechos, y en todo caso, en el plazo máximo de setenta y dos horas, el detenido deberá ser puesto en libertad o a disposición de la autoridad judicial.",
+      "paginas_correctas": [
+        6
+      ],
+      "recuperados": [
+        "BOE-A-1978-31229-consolidado.pdf p.6",
+        "OJ_L_202401689_ES_TXT.pdf p.10",
+        "BOE-A-2026-17882.pdf p.4",
+        "OJ_L_202401689_ES_TXT.pdf p.10",
+        "BOE-A-2026-17882.pdf p.2"
+      ],
+      "faithfulness": 1.0,
+      "juez": [
+        {
+          "frase": "Según el artículo 2 del BOE-A-1978-31229-consolidado.pdf, la detención preventiva no podrá durar más del tiempo estrictamente necesario para la realización de las averiguaciones tendentes al esclarecimiento de los hechos, y en todo caso, en el plazo máximo de setenta y dos horas, el detenido deberá ser puesto en libertad o a disposición de la autoridad judicial.",
+          "respaldada": true
+        }
+      ]
+    },
+    {
+      "pregunta": "¿Cuántas firmas de ciudadanos hacen falta para presentar una proposición de ley?",
+      "respuesta_correcta": "Al menos 500.000 firmas acreditadas.",
+      "respuesta_modelo": "Según el artículo 87 del documento BOE-A-1978-31229-consolidado.pdf, se requieren no menos de 500.000 firmas acreditadas para presentar una proposición de ley.",
+      "paginas_correctas": [
+        19
+      ],
+      "recuperados": [
+        "BOE-A-1978-31229-consolidado.pdf p.19",
+        "BOE-A-1978-31229-consolidado.pdf p.17",
+        "BOE-A-1978-31229-consolidado.pdf p.15",
+        "BOE-A-1978-31229-consolidado.pdf p.17",
+        "BOE-A-1978-31229-consolidado.pdf p.16"
+      ],
+      "faithfulness": 1.0,
+      "juez": [
+        {
+          "frase": "Según el artículo 87 del documento BOE-A-1978-31229-consolidado.pdf, se requieren no menos de 500.000 firmas acreditadas para presentar una proposición de ley.",
+          "respaldada": true
+        }
+      ]
+    },
+    {
+      "pregunta": "¿Qué porcentaje de cumplimiento de los módulos de rendimiento alcanzó la magistrada sancionada en 2021?",
+      "respuesta_correcta": "El 112,6 por 100.",
+      "respuesta_modelo": "Según la sentencia, la magistrada sancionada alcanzó un índice de cumplimiento de los módulos de rendimiento del 112,6 por 100 en el año 2021.",
+      "paginas_correctas": [
+        4
+      ],
+      "recuperados": [
+        "BOE-A-2026-17882.pdf p.2",
+        "BOE-A-2026-17882.pdf p.4",
+        "BOE-A-2026-17882.pdf p.2",
+        "BOE-A-2026-17882.pdf p.25",
+        "BOE-A-2026-17882.pdf p.25"
+      ],
+      "faithfulness": 1.0,
+      "juez": [
+        {
+          "frase": "Según la sentencia, la magistrada sancionada alcanzó un índice de cumplimiento de los módulos de rendimiento del 112,6 por 100 en el año 2021.",
+          "respaldada": true
+        }
+      ]
+    },
+    {
+      "pregunta": "En el recurso de Extremadura contra la Ley de amnistía, ¿cuántos días más le dieron al abogado del Estado para presentar alegaciones?",
+      "respuesta_correcta": "Ocho días más.",
+      "respuesta_modelo": "No hay información suficiente para determinar la cantidad de días adicionales que se le dieron al abogado del Estado para presentar alegaciones.",
+      "paginas_correctas": [
+        9
+      ],
+      "recuperados": [
+        "BOE-A-2026-17883.pdf p.9",
+        "BOE-A-2026-17883.pdf p.12",
+        "BOE-A-2026-17883.pdf p.13",
+        "BOE-A-2026-17883.pdf p.12",
+        "BOE-A-2026-17883.pdf p.11"
+      ],
+      "faithfulness": null,
+      "juez": []
+    },
+    {
+      "pregunta": "How many people did Berkshire's insurance businesses and BNSF Railway each employ at the end of 2023?",
+      "respuesta_correcta": "Unas 43.000 personas en seguros y 37.000 en BNSF Railway.",
+      "respuesta_modelo": "No hay información suficiente para responder a la pregunta.",
+      "paginas_correctas": [
+        25,
+        30
+      ],
+      "recuperados": [
+        "d810841dars.pdf p.23",
+        "d445846dars.pdf p.25",
+        "d948018dars.pdf p.27",
+        "d445846dars.pdf p.53",
+        "d948018dars.pdf p.151"
+      ],
+      "faithfulness": null,
+      "juez": []
+    },
+    {
+      "pregunta": "How many people did Berkshire's insurance businesses employ at the end of 2024?",
+      "respuesta_correcta": "Unas 41.500 personas.",
+      "respuesta_modelo": "Según el documento d445846dars.pdf | Página: 25, Berkshire's insurance businesses employed approximately 41,500 people at the end of 2024.",
+      "paginas_correctas": [
+        23
+      ],
+      "recuperados": [
+        "d810841dars.pdf p.23",
+        "d445846dars.pdf p.25",
+        "d948018dars.pdf p.27",
+        "d810841dars.pdf p.8",
+        "d948018dars.pdf p.151"
+      ],
+      "faithfulness": 0.0,
+      "juez": [
+        {
+          "frase": "Según el documento d445846dars.pdf | Página: 25, Berkshire's insurance businesses employed approximately 41,500 people at the end of 2024.",
+          "respaldada": false
+        }
+      ]
+    },
+    {
+      "pregunta": "How many people did Berkshire's insurance businesses employ at the end of 2025?",
+      "respuesta_correcta": "Unas 42.600 personas.",
+      "respuesta_modelo": "Según el documento, Berkshire's insurance businesses emplearon aproximadamente 42,600 personas a finales de 2025.",
+      "paginas_correctas": [
+        27
+      ],
+      "recuperados": [
+        "d810841dars.pdf p.23",
+        "d948018dars.pdf p.27",
+        "d445846dars.pdf p.25",
+        "d948018dars.pdf p.13",
+        "d810841dars.pdf p.54"
+      ],
+      "faithfulness": 1.0,
+      "juez": [
+        {
+          "frase": "Según el documento, Berkshire's insurance businesses emplearon aproximadamente 42,600 personas a finales de 2025.",
+          "respaldada": true
+        }
+      ]
+    },
+    {
+      "pregunta": "How much money does the World Bank project to improve health in the Pacific islands involve?",
+      "respuesta_correcta": "239,5 millones de dólares.",
+      "respuesta_modelo": "Según el documento, el proyecto PHIT (Pacific Healthy Islands Transformation) del World Bank involucra un presupuesto de $239.5 millones.",
+      "paginas_correctas": [
+        12
+      ],
+      "recuperados": [
+        "IDU-8be4c6e8-00d6-4f4c-a53e-2414064131ff.pdf p.12",
+        "IDU-8be4c6e8-00d6-4f4c-a53e-2414064131ff.pdf p.12",
+        "IDU-8be4c6e8-00d6-4f4c-a53e-2414064131ff.pdf p.17",
+        "IDU-8be4c6e8-00d6-4f4c-a53e-2414064131ff.pdf p.31",
+        "IDU-8be4c6e8-00d6-4f4c-a53e-2414064131ff.pdf p.30"
+      ],
+      "faithfulness": 1.0,
+      "juez": [
+        {
+          "frase": "Según el documento, el proyecto PHIT (Pacific Healthy Islands Transformation) del World Bank involucra un presupuesto de $239.5 millones.",
+          "respaldada": true
+        }
+      ]
+    },
+    {
+      "pregunta": "What are the per capita greenhouse gas emissions of the Least Developed Countries?",
+      "respuesta_correcta": "1,7 toneladas de CO2 equivalente por persona.",
+      "respuesta_modelo": "Según el documento IPCC 2023.pdf, en la página 11, se menciona que los países menos desarrollados (LDCs) tienen per capita emissions de CO2 de 1.7 tCO2-eq.",
+      "paginas_correctas": [
+        11
+      ],
+      "recuperados": [
+        "IPCC 2023.pdf p.11",
+        "IPCC 2023.pdf p.10",
+        "IPCC 2023.pdf p.10",
+        "IPCC 2023.pdf p.10",
+        "IPCC 2023.pdf p.11"
+      ],
+      "faithfulness": 1.0,
+      "juez": [
+        {
+          "frase": "Según el documento IPCC 2023.pdf, en la página 11, se menciona que los países menos desarrollados (LDCs) tienen per capita emissions de CO2 de 1.7 tCO2-eq.",
+          "respaldada": true
+        }
+      ]
+    },
+    {
+      "pregunta": "¿Cuánto sube el dividendo que propone Aena con cargo a 2025 respecto al del año anterior?",
+      "respuesta_correcta": "Un 11,7%.",
+      "respuesta_modelo": "Según el documento, el dividendo propuesto por Aena es de 1,09 euros brutos por acción, lo que supone un incremento del 11,7% respecto al dividendo de 2024, que no se menciona explícitamente. Sin embargo, se menciona que el dividendo de 2024 fue de 0,99 euros brutos por acción, ya que se indica que el dividendo de 2025 es un incremento del 11,7% respecto a la cifra de 2024.",
+      "paginas_correctas": [
+        2
+      ],
+      "recuperados": [
+        "aena-resultados-2025.pdf p.1",
+        "aena-resultados-2025.pdf p.2",
+        "aena-resultados-2025.pdf p.3",
+        "repsol-medidas-alternativas-2025.pdf p.5",
+        "redeia-resultados-2025.pdf p.1"
+      ],
+      "faithfulness": 1.0,
+      "juez": [
+        {
+          "frase": "Según el documento, el dividendo propuesto por Aena es de 1,09 euros brutos por acción, lo que supone un incremento del 11,7% respecto al dividendo de 2024, que no se menciona explícitamente.",
+          "respaldada": true
+        },
+        {
+          "frase": "Sin embargo, se menciona que el dividendo de 2024 fue de 0,99 euros brutos por acción, ya que se indica que el dividendo de 2025 es un incremento del 11,7% respecto a la cifra de 2024.",
+          "respaldada": true
+        }
+      ]
+    },
+    {
+      "pregunta": "¿Por cuánto dinero vendió Redeia su participación en Hispasat?",
+      "respuesta_correcta": "Por 725 millones de euros.",
+      "respuesta_modelo": "Según el documento \"redeia-resultados-2025.pdf\" | Página: 3, Redeia vendió su participación en Hispasat por un importe de 725 millones de euros.",
+      "paginas_correctas": [
+        1
+      ],
+      "recuperados": [
+        "redeia-resultados-2025.pdf p.1",
+        "redeia-resultados-2025.pdf p.3",
+        "redeia-resultados-2025.pdf p.3",
+        "redeia-resultados-1T-2026.pdf p.3",
+        "redeia-resultados-1T-2026.pdf p.1"
+      ],
+      "faithfulness": 1.0,
+      "juez": [
+        {
+          "frase": "Según el documento \"redeia-resultados-2025.pdf\" | Página: 3, Redeia vendió su participación en Hispasat por un importe de 725 millones de euros.",
+          "respaldada": true
+        }
+      ]
+    },
+    {
+      "pregunta": "¿Qué EBITDA obtuvo Redeia en el primer trimestre de 2026?",
+      "respuesta_correcta": "338,8 millones de euros.",
+      "respuesta_modelo": "No hay información suficiente en el contexto proporcionado para determinar el EBITDA de Redeia en el primer trimestre de 2026.",
+      "paginas_correctas": [
+        2
+      ],
+      "recuperados": [
+        "redeia-resultados-1T-2026.pdf p.1",
+        "redeia-resultados-2025.pdf p.3",
+        "redeia-resultados-2025.pdf p.1",
+        "redeia-resultados-2025.pdf p.3",
+        "redeia-resultados-1T-2026.pdf p.3"
+      ],
+      "faithfulness": null,
+      "juez": []
+    },
+    {
+      "pregunta": "¿Cuál fue el ROACE de Repsol en 2025 según las NIIF-UE?",
+      "respuesta_correcta": "Un 6,2% (8,2% a CCS).",
+      "respuesta_modelo": "Según el documento \"repsol-medidas-alternativas-2025.pdf\" | Página: 5, el ROACE de Repsol en 2025 según las NIIF-UE fue del 6,2%.",
+      "paginas_correctas": [
+        5
+      ],
+      "recuperados": [
+        "repsol-medidas-alternativas-2025.pdf p.5",
+        "repsol-medidas-alternativas-1S-2026.pdf p.5",
+        "repsol-medidas-alternativas-2025.pdf p.4",
+        "bme-autocartera-2026.pdf p.8",
+        "repsol-medidas-alternativas-2025.pdf p.12"
+      ],
+      "faithfulness": 1.0,
+      "juez": [
+        {
+          "frase": "Según el documento \"repsol-medidas-alternativas-2025.pdf\" | Página: 5, el ROACE de Repsol en 2025 según las NIIF-UE fue del 6,2%.",
+          "respaldada": true
+        }
+      ]
+    },
+    {
+      "pregunta": "¿Cuál fue el resultado neto ajustado del negocio Industrial de Repsol en el segundo trimestre de 2026?",
+      "respuesta_correcta": "1.243 millones de euros.",
+      "respuesta_modelo": "Según el documento, el resultado neto ajustado del negocio Industrial de Repsol en el segundo trimestre de 2026 fue de 147 millones de euros.",
+      "paginas_correctas": [
+        3
+      ],
+      "recuperados": [
+        "repsol-medidas-alternativas-1S-2026.pdf p.3",
+        "repsol-medidas-alternativas-1S-2026.pdf p.2",
+        "repsol-medidas-alternativas-1S-2026.pdf p.4",
+        "repsol-medidas-alternativas-2025.pdf p.2",
+        "repsol-medidas-alternativas-2025.pdf p.15"
+      ],
+      "faithfulness": 0.0,
+      "juez": [
+        {
+          "frase": "Según el documento, el resultado neto ajustado del negocio Industrial de Repsol en el segundo trimestre de 2026 fue de 147 millones de euros.",
+          "respaldada": false
+        }
+      ]
+    },
+    {
+      "pregunta": "¿Cuántos colegios participaron en el concurso de educación financiera del Banco de España?",
+      "respuesta_correcta": "138 centros educativos en el curso 2023-2024.",
+      "respuesta_modelo": "No hay información suficiente en el contexto proporcionado para determinar la cantidad de colegios que participaron en el concurso de educación financiera del Banco de España. El documento menciona que más de 1.000 centros educativos inscritos en la 14.ª edición del Programa Escolar de Educación Financiera, pero no proporciona una cifra específica para el concurso en cuestión.",
+      "paginas_correctas": [
+        14
+      ],
+      "recuperados": [
+        "bde-institucional-2024-en-breve.pdf p.14",
+        "bde-institucional-2024-en-breve.pdf p.14",
+        "bde-institucional-2024-en-breve.pdf p.10",
+        "bde-institucional-2024-en-breve.pdf p.13",
+        "bde-institucional-2024-en-breve.pdf p.33"
+      ],
+      "faithfulness": null,
+      "juez": []
+    },
+    {
+      "pregunta": "¿Qué parte del balance del Banco de España llegaron a suponer los préstamos TLTRO-III a finales de 2021?",
+      "respuesta_correcta": "El 25% del balance, cerca de 290.000 millones.",
+      "respuesta_modelo": "Según el documento, a finales de 2021, los préstamos TLTRO-III llegaron a representar el 25% del balance del Banco de España.",
+      "paginas_correctas": [
+        8
+      ],
+      "recuperados": [
+        "bde-institucional-2024-capitulo5.pdf p.8",
+        "bde-institucional-2024-capitulo5.pdf p.6",
+        "bde-institucional-2024-capitulo5.pdf p.8",
+        "bde-institucional-2024-capitulo5.pdf p.7",
+        "bde-institucional-2024-en-breve.pdf p.33"
+      ],
+      "faithfulness": 1.0,
+      "juez": [
+        {
+          "frase": "Según el documento, a finales de 2021, los préstamos TLTRO-III llegaron a representar el 25% del balance del Banco de España.",
+          "respaldada": true
+        }
+      ]
+    },
+    {
+      "pregunta": "¿Cuántas acciones propias canceló Iberdrola en 2025?",
+      "respuesta_correcta": "200,6 millones de acciones.",
+      "respuesta_modelo": "Según el documento, Iberdrola canceló 200,6 millones de acciones en 2025.",
+      "paginas_correctas": [
+        8
+      ],
+      "recuperados": [
+        "bme-autocartera-2026.pdf p.8",
+        "bme-autocartera-2026.pdf p.4",
+        "bme-autocartera-2026.pdf p.5",
+        "bme-autocartera-2026.pdf p.6",
+        "bme-autocartera-2026.pdf p.9"
+      ],
+      "faithfulness": 1.0,
+      "juez": [
+        {
+          "frase": "Según el documento, Iberdrola canceló 200,6 millones de acciones en 2025.",
+          "respaldada": true
+        }
+      ]
+    }
+  ],
+  "semantico": [
+    {
+      "pregunta": "Según el apartado 9, ¿cuánto tiempo mantienen su validez los certificados cuando se ha retirado una designación, salvo en los casos excluidos?",
+      "respuesta_correcta": "Nueve meses.",
+      "respuesta_modelo": "Según el apartado 9 del documento, los certificados mantienen su validez durante nueve meses en las circunstancias siguientes:\n\na) la autoridad nacional competente del Estado miembro en el que tiene su domicilio social el proveedor del sistema de IA de alto riesgo cubierto por el certificado ha confirmado que no existe ningún riesgo para la salud, la seguridad o los derechos fundamentales asociado al sistema de IA de alto riesgo de que se trate, y\nb) otro organismo notificado ha confirmado por escrito que asumirá la responsabilidad inmediata de dichos sistemas de IA y completa su evaluación en el plazo de doce meses a partir de la retirada de la designación.\n\nEn ambos casos, los certificados mantienen su validez durante nueve meses.",
+      "paginas_correctas": [
+        75
+      ],
+      "recuperados": [
+        "OJ_L_202401689_ES_TXT.pdf p.75",
+        "OJ_L_202401689_ES_TXT.pdf p.74",
+        "OJ_L_202401689_ES_TXT.pdf p.74",
+        "OJ_L_202401689_ES_TXT.pdf p.79",
+        "OJ_L_202401689_ES_TXT.pdf p.74"
+      ],
+      "faithfulness": 1.0,
+      "juez": [
+        {
+          "frase": "Según el apartado 9 del documento, los certificados mantienen su validez durante nueve meses en las circunstancias siguientes:",
+          "respaldada": true
+        },
+        {
+          "frase": "a) la autoridad nacional competente del Estado miembro en el que tiene su domicilio social el proveedor del sistema de IA de alto riesgo cubierto por el certificado ha confirmado que no existe ningún riesgo para la salud, la seguridad o los derechos fundamentales asociado al sistema de IA de alto riesgo de que se trate, y",
+          "respaldada": true
+        },
+        {
+          "frase": "b) otro organismo notificado ha confirmado por escrito que asumirá la responsabilidad inmediata de dichos sistemas de IA y completa su evaluación en el plazo de doce meses a partir de la retirada de la designación.",
+          "respaldada": true
+        },
+        {
+          "frase": "En ambos casos, los certificados mantienen su validez durante nueve meses.",
+          "respaldada": true
+        }
+      ]
+    },
+    {
+      "pregunta": "Si un sistema de IA de alto riesgo causa la muerte de una persona, ¿cuántos días como máximo hay para comunicarlo a las autoridades?",
+      "respuesta_correcta": "Diez días desde que se tiene conocimiento del incidente.",
+      "respuesta_modelo": "No hay información suficiente en el contexto proporcionado para determinar el plazo máximo para comunicar la notificación de una muerte causada por un sistema de IA de alto riesgo a las autoridades.",
+      "paginas_correctas": [
+        102
+      ],
+      "recuperados": [
+        "OJ_L_202401689_ES_TXT.pdf p.102",
+        "OJ_L_202401689_ES_TXT.pdf p.102",
+        "OJ_L_202401689_ES_TXT.pdf p.80",
+        "OJ_L_202401689_ES_TXT.pdf p.64",
+        "OJ_L_202401689_ES_TXT.pdf p.66"
+      ],
+      "faithfulness": null,
+      "juez": []
+    },
+    {
+      "pregunta": "What values of warmup steps and label smoothing were used to train the Transformer?",
+      "respuesta_correcta": "4000 warmup steps y label smoothing de 0.1.",
+      "respuesta_modelo": "Según el documento, se utilizaron los siguientes valores:\n\n* Warmup_steps: 4000\n* ϵls (label smoothing): 0.1\n\nEstos valores se mencionan en la sección 5.3 Optimizer del documento.",
+      "paginas_correctas": [
+        7,
+        8
+      ],
+      "recuperados": [
+        "1706.03762v7.pdf p.7",
+        "1706.03762v7.pdf p.8",
+        "1706.03762v7.pdf p.9",
+        "1706.03762v7.pdf p.8",
+        "1706.03762v7.pdf p.10"
+      ],
+      "faithfulness": 0.75,
+      "juez": [
+        {
+          "frase": "Según el documento, se utilizaron los siguientes valores:",
+          "respaldada": true
+        },
+        {
+          "frase": "* Warmup_steps: 4000",
+          "respaldada": true
+        },
+        {
+          "frase": "* ϵls (label smoothing): 0.1",
+          "respaldada": true
+        },
+        {
+          "frase": "Estos valores se mencionan en la sección 5.3 Optimizer del documento.",
+          "respaldada": false
+        }
+      ]
+    },
+    {
+      "pregunta": "¿Cuántas horas puede retener la policía a una persona antes de soltarla o llevarla ante un juez?",
+      "respuesta_correcta": "72 horas como máximo.",
+      "respuesta_modelo": "No hay información suficiente en el contexto proporcionado para determinar con precisión el plazo máximo de retención de la policía. El artículo 17.2 del documento BOE-A-1978-31229-consolidado.pdf establece que la detención preventiva no puede durar más del tiempo estrictamente necesario para la realización de las averiguaciones tendentes al esclarecimiento de los hechos, y en todo caso, en el plazo máximo de setenta y dos horas, el detenido deberá ser puesto en libertad o a disposición de la autoridad judicial. Sin embargo, no se proporciona una definición clara de \"tiempo estrictamente necesario\".",
+      "paginas_correctas": [
+        6
+      ],
+      "recuperados": [
+        "BOE-A-1978-31229-consolidado.pdf p.6",
+        "BOE-A-1978-31229-consolidado.pdf p.6",
+        "OJ_L_202401689_ES_TXT.pdf p.10",
+        "BOE-A-2026-17882.pdf p.2",
+        "BOE-A-2026-17882.pdf p.4"
+      ],
+      "faithfulness": null,
+      "juez": []
+    },
+    {
+      "pregunta": "¿Cuántas firmas de ciudadanos hacen falta para presentar una proposición de ley?",
+      "respuesta_correcta": "Al menos 500.000 firmas acreditadas.",
+      "respuesta_modelo": "Según el artículo 3 del documento BOE-A-1978-31229-consolidado.pdf, página 19, se requieren no menos de 500.000 firmas acreditadas para presentar una iniciativa popular.",
+      "paginas_correctas": [
+        19
+      ],
+      "recuperados": [
+        "BOE-A-1978-31229-consolidado.pdf p.19",
+        "BOE-A-1978-31229-consolidado.pdf p.18",
+        "BOE-A-1978-31229-consolidado.pdf p.19",
+        "BOE-A-1978-31229-consolidado.pdf p.17",
+        "BOE-A-1978-31229-consolidado.pdf p.33"
+      ],
+      "faithfulness": 1.0,
+      "juez": [
+        {
+          "frase": "Según el artículo 3 del documento BOE-A-1978-31229-consolidado.pdf, página 19, se requieren no menos de 500.000 firmas acreditadas para presentar una iniciativa popular.",
+          "respaldada": true
+        }
+      ]
+    },
+    {
+      "pregunta": "¿Qué porcentaje de cumplimiento de los módulos de rendimiento alcanzó la magistrada sancionada en 2021?",
+      "respuesta_correcta": "El 112,6 por 100.",
+      "respuesta_modelo": "Según el documento BOE-A-2026-17882.pdf | Página 4, la magistrada sancionada alcanzó un índice de cumplimiento de los módulos del 112,6 por 100 en el año 2021.",
+      "paginas_correctas": [
+        4
+      ],
+      "recuperados": [
+        "BOE-A-2026-17882.pdf p.2",
+        "BOE-A-2026-17882.pdf p.4",
+        "BOE-A-2026-17882.pdf p.25",
+        "BOE-A-2026-17882.pdf p.2",
+        "BOE-A-2026-17882.pdf p.4"
+      ],
+      "faithfulness": 0.0,
+      "juez": [
+        {
+          "frase": "Según el documento BOE-A-2026-17882.pdf | Página 4, la magistrada sancionada alcanzó un índice de cumplimiento de los módulos del 112,6 por 100 en el año 2021.",
+          "respaldada": false
+        }
+      ]
+    },
+    {
+      "pregunta": "En el recurso de Extremadura contra la Ley de amnistía, ¿cuántos días más le dieron al abogado del Estado para presentar alegaciones?",
+      "respuesta_correcta": "Ocho días más.",
+      "respuesta_modelo": "No hay información suficiente para responder a la pregunta. El contexto proporcionado se centra en el recurso de inconstitucionalidad presentado por la Junta de Extremadura contra la Ley de amnistía, pero no proporciona detalles sobre el plazo inicial para presentar alegaciones ni el plazo adicional concedido al abogado del Estado.",
+      "paginas_correctas": [
+        9
+      ],
+      "recuperados": [
+        "BOE-A-2026-17883.pdf p.9",
+        "BOE-A-2026-17883.pdf p.9",
+        "BOE-A-2026-17883.pdf p.12",
+        "BOE-A-2026-17883.pdf p.12",
+        "BOE-A-2026-17883.pdf p.13"
+      ],
+      "faithfulness": null,
+      "juez": []
+    },
+    {
+      "pregunta": "How many people did Berkshire's insurance businesses and BNSF Railway each employ at the end of 2023?",
+      "respuesta_correcta": "Unas 43.000 personas en seguros y 37.000 en BNSF Railway.",
+      "respuesta_modelo": "No hay información suficiente para responder a la pregunta. En los documentos proporcionados, solo se menciona la cantidad de personas que trabajan en Berkshire's insurance businesses, pero no se menciona la cantidad de personas que trabajan en BNSF Railway.",
+      "paginas_correctas": [
+        25,
+        30
+      ],
+      "recuperados": [
+        "d810841dars.pdf p.23",
+        "d445846dars.pdf p.25",
+        "d948018dars.pdf p.27",
+        "d445846dars.pdf p.35",
+        "d948018dars.pdf p.27"
+      ],
+      "faithfulness": null,
+      "juez": []
+    },
+    {
+      "pregunta": "How many people did Berkshire's insurance businesses employ at the end of 2024?",
+      "respuesta_correcta": "Unas 41.500 personas.",
+      "respuesta_modelo": "Según el documento d810841dars.pdf, Berkshire's insurance businesses emplearon aproximadamente 41,500 personas a finales de 2024.",
+      "paginas_correctas": [
+        23
+      ],
+      "recuperados": [
+        "d810841dars.pdf p.23",
+        "d445846dars.pdf p.25",
+        "d948018dars.pdf p.27",
+        "d810841dars.pdf p.23",
+        "d948018dars.pdf p.27"
+      ],
+      "faithfulness": 1.0,
+      "juez": [
+        {
+          "frase": "Según el documento d810841dars.pdf, Berkshire's insurance businesses emplearon aproximadamente 41,500 personas a finales de 2024.",
+          "respaldada": true
+        }
+      ]
+    },
+    {
+      "pregunta": "How many people did Berkshire's insurance businesses employ at the end of 2025?",
+      "respuesta_correcta": "Unas 42.600 personas.",
+      "respuesta_modelo": "Según el documento, Berkshire's insurance businesses emplearon aproximadamente 42,600 personas a finales de 2025.",
+      "paginas_correctas": [
+        27
+      ],
+      "recuperados": [
+        "d948018dars.pdf p.27",
+        "d948018dars.pdf p.27",
+        "d810841dars.pdf p.23",
+        "d445846dars.pdf p.25",
+        "d810841dars.pdf p.23"
+      ],
+      "faithfulness": 1.0,
+      "juez": [
+        {
+          "frase": "Según el documento, Berkshire's insurance businesses emplearon aproximadamente 42,600 personas a finales de 2025.",
+          "respaldada": true
+        }
+      ]
+    },
+    {
+      "pregunta": "How much money does the World Bank project to improve health in the Pacific islands involve?",
+      "respuesta_correcta": "239,5 millones de dólares.",
+      "respuesta_modelo": "Según el documento, el proyecto Pacific Healthy Islands Transformation (PHIT) del World Bank involucra un presupuesto de $239.5 millones.",
+      "paginas_correctas": [
+        12
+      ],
+      "recuperados": [
+        "IDU-8be4c6e8-00d6-4f4c-a53e-2414064131ff.pdf p.12",
+        "IDU-8be4c6e8-00d6-4f4c-a53e-2414064131ff.pdf p.12",
+        "IDU-8be4c6e8-00d6-4f4c-a53e-2414064131ff.pdf p.17",
+        "IDU-8be4c6e8-00d6-4f4c-a53e-2414064131ff.pdf p.31",
+        "IDU-8be4c6e8-00d6-4f4c-a53e-2414064131ff.pdf p.21"
+      ],
+      "faithfulness": 1.0,
+      "juez": [
+        {
+          "frase": "Según el documento, el proyecto Pacific Healthy Islands Transformation (PHIT) del World Bank involucra un presupuesto de $239.5 millones.",
+          "respaldada": true
+        }
+      ]
+    },
+    {
+      "pregunta": "What are the per capita greenhouse gas emissions of the Least Developed Countries?",
+      "respuesta_correcta": "1,7 toneladas de CO2 equivalente por persona.",
+      "respuesta_modelo": "Según el documento IPCC 2023.pdf, en la página 11, se menciona que los países menos desarrollados (LDCs) tienen per capita emissions de CO2 de 1.7 tCO2-eq.",
+      "paginas_correctas": [
+        11
+      ],
+      "recuperados": [
+        "IPCC 2023.pdf p.11",
+        "IPCC 2023.pdf p.10",
+        "IPCC 2023.pdf p.10",
+        "IDU-8be4c6e8-00d6-4f4c-a53e-2414064131ff.pdf p.15",
+        "IPCC 2023.pdf p.10"
+      ],
+      "faithfulness": 1.0,
+      "juez": [
+        {
+          "frase": "Según el documento IPCC 2023.pdf, en la página 11, se menciona que los países menos desarrollados (LDCs) tienen per capita emissions de CO2 de 1.7 tCO2-eq.",
+          "respaldada": true
+        }
+      ]
+    },
+    {
+      "pregunta": "¿Cuánto sube el dividendo que propone Aena con cargo a 2025 respecto al del año anterior?",
+      "respuesta_correcta": "Un 11,7%.",
+      "respuesta_modelo": "Según el documento, el dividendo propuesto por Aena para 2025 es de 1,09 euros brutos por acción, y el dividendo del año anterior (2024) es de 0,99 euros brutos por acción (no se especifica explícitamente, pero se menciona que es un 11,7% menor que el de 2025).\n\nPor lo tanto, el dividendo que propone Aena con cargo a 2025 respecto al del año anterior aumenta en 0,10 euros brutos por acción, o un 10,1% más que el dividendo del año anterior.",
+      "paginas_correctas": [
+        2
+      ],
+      "recuperados": [
+        "aena-resultados-2025.pdf p.1",
+        "aena-resultados-2025.pdf p.2",
+        "aena-resultados-2025.pdf p.1",
+        "aena-resultados-2025.pdf p.3",
+        "redeia-resultados-2025.pdf p.3"
+      ],
+      "faithfulness": 0.5,
+      "juez": [
+        {
+          "frase": "Según el documento, el dividendo propuesto por Aena para 2025 es de 1,09 euros brutos por acción, y el dividendo del año anterior (2024) es de 0,99 euros brutos por acción (no se especifica explícitamente, pero se menciona que es un 11,7% menor que el de 2025).",
+          "respaldada": false
+        },
+        {
+          "frase": "Por lo tanto, el dividendo que propone Aena con cargo a 2025 respecto al del año anterior aumenta en 0,10 euros brutos por acción, o un 10,1% más que el dividendo del año anterior.",
+          "respaldada": true
+        }
+      ]
+    },
+    {
+      "pregunta": "¿Por cuánto dinero vendió Redeia su participación en Hispasat?",
+      "respuesta_correcta": "Por 725 millones de euros.",
+      "respuesta_modelo": "Según el documento \"redeia-resultados-2025.pdf\" | Página: 1, Redeia vendió su participación en Hispasat por un importe de 725 millones de euros.",
+      "paginas_correctas": [
+        1
+      ],
+      "recuperados": [
+        "redeia-resultados-2025.pdf p.3",
+        "redeia-resultados-2025.pdf p.1",
+        "redeia-resultados-2025.pdf p.3",
+        "redeia-resultados-1T-2026.pdf p.3",
+        "redeia-resultados-1T-2026.pdf p.1"
+      ],
+      "faithfulness": 1.0,
+      "juez": [
+        {
+          "frase": "Según el documento \"redeia-resultados-2025.pdf\" | Página: 1, Redeia vendió su participación en Hispasat por un importe de 725 millones de euros.",
+          "respaldada": true
+        }
+      ]
+    },
+    {
+      "pregunta": "¿Qué EBITDA obtuvo Redeia en el primer trimestre de 2026?",
+      "respuesta_correcta": "338,8 millones de euros.",
+      "respuesta_modelo": "No hay información suficiente en el contexto proporcionado para determinar el EBITDA de Redeia en el primer trimestre de 2026. El documento \"redeia-resultados-1T-2026.pdf\" no menciona explícitamente el EBITDA para el primer trimestre de 2026. Sin embargo, se menciona que el resultado bruto de explotación de Redeia (EBITDA) alcanzó los 1.258,3 millones de euros al cierre de 2025, y se menciona que el beneficio neto alcanzó los 140,3 millones de euros en el primer trimestre de 2026.",
+      "paginas_correctas": [
+        2
+      ],
+      "recuperados": [
+        "redeia-resultados-1T-2026.pdf p.1",
+        "redeia-resultados-2025.pdf p.3",
+        "redeia-resultados-1T-2026.pdf p.2",
+        "redeia-resultados-2025.pdf p.1",
+        "redeia-resultados-2025.pdf p.3"
+      ],
+      "faithfulness": null,
+      "juez": []
+    },
+    {
+      "pregunta": "¿Cuál fue el ROACE de Repsol en 2025 según las NIIF-UE?",
+      "respuesta_correcta": "Un 6,2% (8,2% a CCS).",
+      "respuesta_modelo": "Según el documento \"repsol-medidas-alternativas-2025.pdf\" | Página 5, el ROACE de Repsol en 2025 según las NIIF-UE es de 6,2%.",
+      "paginas_correctas": [
+        5
+      ],
+      "recuperados": [
+        "repsol-medidas-alternativas-2025.pdf p.5",
+        "bme-autocartera-2026.pdf p.8",
+        "repsol-medidas-alternativas-2025.pdf p.2",
+        "repsol-medidas-alternativas-2025.pdf p.13",
+        "repsol-medidas-alternativas-2025.pdf p.4"
+      ],
+      "faithfulness": 0.0,
+      "juez": [
+        {
+          "frase": "Según el documento \"repsol-medidas-alternativas-2025.pdf\" | Página 5, el ROACE de Repsol en 2025 según las NIIF-UE es de 6,2%.",
+          "respaldada": false
+        }
+      ]
+    },
+    {
+      "pregunta": "¿Cuál fue el resultado neto ajustado del negocio Industrial de Repsol en el segundo trimestre de 2026?",
+      "respuesta_correcta": "1.243 millones de euros.",
+      "respuesta_modelo": "No hay información suficiente en el contexto proporcionado para determinar el resultado neto ajustado del negocio Industrial de Repsol en el segundo trimestre de 2026.",
+      "paginas_correctas": [
+        3
+      ],
+      "recuperados": [
+        "repsol-medidas-alternativas-1S-2026.pdf p.3",
+        "repsol-medidas-alternativas-1S-2026.pdf p.4",
+        "repsol-medidas-alternativas-1S-2026.pdf p.3",
+        "repsol-medidas-alternativas-1S-2026.pdf p.8",
+        "repsol-medidas-alternativas-1S-2026.pdf p.2"
+      ],
+      "faithfulness": null,
+      "juez": []
+    },
+    {
+      "pregunta": "¿Cuántos colegios participaron en el concurso de educación financiera del Banco de España?",
+      "respuesta_correcta": "138 centros educativos en el curso 2023-2024.",
+      "respuesta_modelo": "No hay información suficiente en el contexto proporcionado para determinar el número de colegios que participaron en el concurso de educación financiera del Banco de España.",
+      "paginas_correctas": [
+        14
+      ],
+      "recuperados": [
+        "bde-institucional-2024-en-breve.pdf p.14",
+        "bde-institucional-2024-en-breve.pdf p.14",
+        "bde-institucional-2024-en-breve.pdf p.13",
+        "bde-institucional-2024-en-breve.pdf p.14",
+        "bde-institucional-2024-en-breve.pdf p.10"
+      ],
+      "faithfulness": null,
+      "juez": []
+    },
+    {
+      "pregunta": "¿Qué parte del balance del Banco de España llegaron a suponer los préstamos TLTRO-III a finales de 2021?",
+      "respuesta_correcta": "El 25% del balance, cerca de 290.000 millones.",
+      "respuesta_modelo": "Según el documento \"bde-institucional-2024-capitulo5.pdf\" y específicamente la página 8, a finales de 2021, los préstamos TLTRO-III llegaron a suponer el 25% del balance del Banco de España.",
+      "paginas_correctas": [
+        8
+      ],
+      "recuperados": [
+        "bde-institucional-2024-capitulo5.pdf p.8",
+        "bde-institucional-2024-capitulo5.pdf p.6",
+        "bde-institucional-2024-en-breve.pdf p.33",
+        "bde-institucional-2024-capitulo5.pdf p.13",
+        "bde-institucional-2024-capitulo5.pdf p.8"
+      ],
+      "faithfulness": 1.0,
+      "juez": [
+        {
+          "frase": "Según el documento \"bde-institucional-2024-capitulo5.pdf\" y específicamente la página 8, a finales de 2021, los préstamos TLTRO-III llegaron a suponer el 25% del balance del Banco de España.",
+          "respaldada": true
+        }
+      ]
+    },
+    {
+      "pregunta": "¿Cuántas acciones propias canceló Iberdrola en 2025?",
+      "respuesta_correcta": "200,6 millones de acciones.",
+      "respuesta_modelo": "Según el documento, Iberdrola canceló 200,6 millones de acciones en 2025.",
+      "paginas_correctas": [
+        8
+      ],
+      "recuperados": [
+        "bme-autocartera-2026.pdf p.8",
+        "bme-autocartera-2026.pdf p.4",
+        "bme-autocartera-2026.pdf p.6",
+        "bme-autocartera-2026.pdf p.5",
+        "bme-autocartera-2026.pdf p.3"
+      ],
+      "faithfulness": 1.0,
+      "juez": [
+        {
+          "frase": "Según el documento, Iberdrola canceló 200,6 millones de acciones en 2025.",
+          "respaldada": true
+        }
+      ]
+    }
+  ]
+}

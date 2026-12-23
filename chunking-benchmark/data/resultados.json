@@ -1,0 +1,26 @@
+{
+  "fixed_size": {
+    "fragmentos": 2041,
+    "recall@1": 0.75,
+    "recall@3": 0.925,
+    "recall@5": 0.975,
+    "faithfulness": 0.861,
+    "sin_respuesta": 2
+  },
+  "recursive": {
+    "fragmentos": 2057,
+    "recall@1": 0.725,
+    "recall@3": 0.925,
+    "recall@5": 0.925,
+    "faithfulness": 0.844,
+    "sin_respuesta": 4
+  },
+  "semantico": {
+    "fragmentos": 2903,
+    "recall@1": 0.725,
+    "recall@3": 0.975,
+    "recall@5": 0.975,
+    "faithfulness": 0.788,
+    "sin_respuesta": 7
+  }
+}

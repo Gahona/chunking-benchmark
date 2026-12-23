@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+chunking-benchmark/separar_data.py
+chunking-benchmark/data/*
+!chunking-benchmark/data/resultados.json
+!chunking-benchmark/data/respuestas.json
